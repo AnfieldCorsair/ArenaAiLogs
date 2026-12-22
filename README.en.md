@@ -95,6 +95,14 @@ I value transparency. Here is why this extension is safe to use:
 2. **No External Calls**: The extension does not use `fetch` or `XMLHttpRequest` to send data to external servers. It has zero telemetry.
 3. **Bundled Dependencies**: Libraries like `html2pdf.js` and `turndown` are included locally in the `/lib` folder. We do not load scripts from CDNs or third-party clouds.
 4. **Manifest V3**: Complies with the latest Chrome security standards, which restrict the execution of remote code.
-5. **Open Source**: Every line of code is available for manual audit. You can verify the `static-checks.ps1` in the `/tests` folder to see how the code is validated.
+5. **Source Available**: Every line of code is available for manual audit. You can verify the `static-checks.ps1` in the `/tests` folder to see how the code is validated.
 
 **No Cloud. No Tracking. Just your logs.**
+
+## License
+
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE), SPDX: `LicenseRef-MITNC-1.0`. Original text: [the-shop/mitnc](https://github.com/the-shop/mitnc).
+
+MIT-style terms for everyone except Anthropic, PBC, its affiliates, people acting on their behalf, and systems operated for their benefit. Copies and derivative works must keep the exclusion (Section 2). You may still use the code with any tools you choose, for your own non-Anthropic purposes.
+
+This is a source-available license, not an OSI-approved open source license. Versions published earlier under MIT remain available under MIT. The `LICENSE` file is authoritative; this is only a summary.
