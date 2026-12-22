@@ -1,5 +1,7 @@
 # Arena Chat Exporter
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 Manifest V3 Chrome/Chromium/Brave extension for exporting AI Arena chat logs from `arena.ai` and `chat.lmsys.org`.
 
 - English README: [README.en.md](README.en.md)
@@ -25,3 +27,7 @@ This extension is built with a "Privacy First" approach.
 
 
 Release version: `1.1.0`.
+
+# License / Лицензия
+
+[MITNC-1.0](LICENSE) (`LicenseRef-MITNC-1.0`): [English](README.en.md#license) · [Русский](README.ru.md#лицензия)
