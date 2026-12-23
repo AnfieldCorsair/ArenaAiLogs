@@ -3,6 +3,12 @@
   "name": "Arena Chat Exporter",
   "description": "On-page exporter for Arena AI chat histories with TXT, Markdown, HTML, and PDF export.",
   "version": "1.2.0",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
   "permissions": [
     "downloads",
     "scripting",
@@ -16,7 +22,11 @@
     "service_worker": "background.js"
   },
   "action": {
-    "default_title": "Arena Chat Exporter"
+    "default_title": "Arena Chat Exporter",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png"
+    }
   },
   "content_scripts": [
     {

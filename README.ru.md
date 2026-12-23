@@ -1,4 +1,22 @@
+<div align="center">
+
+<img src="chrome-extension/icons/icon.svg" width="96" height="96" alt="Иконка Arena Chat Exporter"/>
+
 # Arena Chat Exporter
+
+**Сохраняет чаты Arena AI в TXT, Markdown, HTML и PDF прямо со страницы.**
+
+<a href="https://mitncpulse.dev/#repo/AnfieldCorsair/ArenaAiLogs"><picture><source media="(prefers-color-scheme: dark)" srcset="https://mitncpulse.dev/badges/1237121363.svg"/><img src="https://mitncpulse.dev/badges/1237121363-light.svg" alt="Лицензия MITNC-1.0, подтверждена MITNC Pulse" height="20"/></picture></a>
+<a href="https://github.com/AnfieldCorsair/ArenaAiLogs/releases/latest"><img src="https://img.shields.io/github/manifest-json/v/AnfieldCorsair/ArenaAiLogs?filename=chrome-extension%2Fmanifest.json&label=version&color=4f46e5" alt="Версия" height="20"/></a>
+<img src="https://img.shields.io/badge/Manifest-V3-4f46e5" alt="Manifest V3" height="20"/>
+
+[English](README.md) · **Русский**
+
+[Скачать](https://github.com/AnfieldCorsair/ArenaAiLogs/releases/latest) · [Дорожная карта](ROADMAP.ru.md)
+
+</div>
+
+<img alt="Панель экспорта в Side-by-Side чате" src="https://github.com/user-attachments/assets/7a1b5712-6411-4217-b07f-730a035dea30" />
 
 Расширение для Chrome, Chromium и Brave на Manifest V3. Встраивает меню экспорта прямо в страницы `arena.ai` и `chat.lmsys.org`, парсит Direct и Side-by-Side чаты и сохраняет историю в удобных форматах.
 
@@ -20,11 +38,14 @@
 
 ## Установка
 
-1. Открой `chrome://extensions/`.
-2. Включи `Developer mode` / `Режим разработчика`.
-3. Нажми `Load unpacked` / `Загрузить распакованное расширение`.
-4. Выбери папку `chrome-extension`.
-5. Обнови страницу чата.
+1. Скачай ZIP из [последнего релиза](https://github.com/AnfieldCorsair/ArenaAiLogs/releases/latest) и распакуй его.
+2. Открой `chrome://extensions/`.
+3. Включи `Developer mode` / `Режим разработчика`.
+4. Нажми `Load unpacked` / `Загрузить распакованное расширение`.
+5. Выбери распакованную папку.
+6. Обнови страницу чата.
+
+Для установки из исходников клонируй репозиторий и на шаге 5 выбери папку `chrome-extension`.
 
 ## Использование
 
