@@ -1,0 +1,56 @@
+name: Extension package
+
+# Pull requests: run the checks and build the ZIP.
+# Published release: do the same and attach the ZIP to the release.
+on:
+  pull_request:
+  release:
+    types: [published]
+
+permissions:
+  contents: read
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+
+      - name: Static checks
+        shell: pwsh
+        run: ./chrome-extension/tests/static-checks.ps1
+
+      - name: Parser tests
+        working-directory: chrome-extension/tests
+        run: |
+          npm install --no-audit --no-fund
+          npm test
+
+      - name: Build ZIP
+        id: build
+        run: |
+          version=$(jq -r .version chrome-extension/manifest.json)
+          zip_path="$RUNNER_TEMP/arena-chat-exporter-$version.zip"
+          cp LICENSE chrome-extension/
+          (cd chrome-extension && zip -qrX "$zip_path" . -x 'tests/*' 'icons/*.svg')
+          unzip -l "$zip_path"
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+          echo "zip=$zip_path" >> "$GITHUB_OUTPUT"
+
+      - name: Attach ZIP to the release
+        if: github.event_name == 'release'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.event.release.tag_name }}
+          VERSION: ${{ steps.build.outputs.version }}
+          ZIP: ${{ steps.build.outputs.zip }}
+        run: |
+          if [ "$TAG" != "v$VERSION" ]; then
+            echo "::error::Release tag $TAG does not match manifest version $VERSION"
+            exit 1
+          fi
+          gh release upload "$TAG" "$ZIP" --clobber

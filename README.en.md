@@ -1,4 +1,6 @@
-# Arena Chat Exporter
+# Arena Chat Exporter: Documentation
+
+[← Overview](README.md) · [Русский](README.ru.md) · [Roadmap](ROADMAP.en.md)
 
 A Manifest V3 extension for Chrome, Chromium, and Brave. It injects an export menu directly into `arena.ai` and `chat.lmsys.org`, parses Direct and Side-by-Side chats, and saves clean chat logs.
 
@@ -20,11 +22,14 @@ A Manifest V3 extension for Chrome, Chromium, and Brave. It injects an export me
 
 ## Installation
 
-1. Open `chrome://extensions/`.
-2. Enable `Developer mode`.
-3. Click `Load unpacked`.
-4. Select the `chrome-extension` folder.
-5. Reload the chat page.
+1. Download the ZIP from the [latest release](https://github.com/AnfieldCorsair/ArenaAiLogs/releases/latest) and unpack it.
+2. Open `chrome://extensions/`.
+3. Enable `Developer mode`.
+4. Click `Load unpacked`.
+5. Select the unpacked folder.
+6. Reload the chat page.
+
+To install from source, clone the repository and select the `chrome-extension` folder in step 5.
 
 ## Usage
 

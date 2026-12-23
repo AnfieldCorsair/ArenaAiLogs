@@ -1,33 +1,50 @@
+<div align="center">
+
+<img src="chrome-extension/icons/icon.svg" width="96" height="96" alt="Arena Chat Exporter icon"/>
+
 # Arena Chat Exporter
 
-[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+**Save your Arena AI chats as TXT, Markdown, HTML, or PDF, right from the page.**
 
-Manifest V3 Chrome/Chromium/Brave extension for exporting AI Arena chat logs from `arena.ai` and `chat.lmsys.org`.
+<a href="https://mitncpulse.dev/#repo/AnfieldCorsair/ArenaAiLogs"><picture><source media="(prefers-color-scheme: dark)" srcset="https://mitncpulse.dev/badges/1237121363.svg"/><img src="https://mitncpulse.dev/badges/1237121363-light.svg" alt="License: MITNC-1.0, verified by MITNC Pulse" height="20"/></picture></a>
+<a href="https://github.com/AnfieldCorsair/ArenaAiLogs/releases/latest"><img src="https://img.shields.io/github/manifest-json/v/AnfieldCorsair/ArenaAiLogs?filename=chrome-extension%2Fmanifest.json&label=version&color=4f46e5" alt="Version" height="20"/></a>
+<img src="https://img.shields.io/badge/Manifest-V3-4f46e5" alt="Manifest V3" height="20"/>
 
-- English README: [README.en.md](README.en.md)
-- Русская версия: [README.ru.md](README.ru.md)
-- English roadmap: [ROADMAP.en.md](ROADMAP.en.md)
-- Дорожная карта: [ROADMAP.ru.md](ROADMAP.ru.md)
+**English** · [Русский](README.ru.md)
 
+[Download](https://github.com/AnfieldCorsair/ArenaAiLogs/releases/latest) · [Documentation](README.en.md) · [Roadmap](ROADMAP.en.md)
 
-# 🛡️ Security & Privacy / Безопасность
-This extension is built with a "Privacy First" approach. 
-Данное расширение разработано с приоритетом на конфиденциальность.
+</div>
 
-- [English: Security Details](#-security--privacy-audit)
-- [Русский: Детали безопасности](#-безопасность-и-аудит)
+<img alt="Export panel on a Side-by-Side chat" src="https://github.com/user-attachments/assets/7a1b5712-6411-4217-b07f-730a035dea30" />
 
-# Assets
+## Features
 
-- Side-By-Side
-<img width="1146" height="714" alt="side-by-side" src="https://github.com/user-attachments/assets/7a1b5712-6411-4217-b07f-730a035dea30" />
+- **Direct and Side-by-Side chats.** The mode is detected automatically and can be set by hand.
+- **Four formats.** HTML keeps the two-column layout, TXT and Markdown are easy to reuse, PDF works as a visual archive.
+- **Export only what you need:** the full chat, your prompts, or the answers of one side.
+- **Flexible labels:** real model names, left/right, numbers, or an anonymous `AI`.
+- **Private by design.** Everything runs in your browser: no servers, no telemetry. [Details](README.en.md#%EF%B8%8F-security--privacy-audit)
 
-- Direct-Mode
-<img width="1138" height="690" alt="direct-mode" src="https://github.com/user-attachments/assets/b10bbc86-0466-471e-8b0c-ed78b3646874" />
+The panel is available in English, Russian, German, Spanish, and Portuguese.
 
+## Install
 
-Release version: `1.1.0`.
+Works in Chrome, Chromium, and Brave.
 
-# License / Лицензия
+1. Download the ZIP from the [latest release](https://github.com/AnfieldCorsair/ArenaAiLogs/releases/latest) and unpack it.
+2. Open `chrome://extensions/` and turn on **Developer mode**.
+3. Click **Load unpacked** and select the unpacked folder.
 
-[MITNC-1.0](LICENSE) (`LicenseRef-MITNC-1.0`): [English](README.en.md#license) · [Русский](README.ru.md#лицензия)
+Open or reload a chat on `arena.ai` or `chat.lmsys.org`. The **Export Chat** panel appears below the message box.
+
+<details>
+<summary>Screenshot: Direct chat</summary>
+
+<img alt="Export panel on a Direct chat" src="https://github.com/user-attachments/assets/b10bbc86-0466-471e-8b0c-ed78b3646874" />
+
+</details>
+
+## License
+
+[MITNC-1.0](LICENSE): MIT-style terms for everyone except Anthropic, PBC and parties acting for it. Source-available, not OSI open source. [Summary](README.en.md#license)
